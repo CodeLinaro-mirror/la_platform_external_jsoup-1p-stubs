@@ -1,0 +1,11 @@
+name: "jsoup-1p-stubs"
+description:
+    "Stub annotations to replace external dependencies required in jsoup."
+
+third_party {
+  identifier {
+    type: "LocalSource"
+    primary_source: true
+  }
+  license_type: NOTICE
+}
