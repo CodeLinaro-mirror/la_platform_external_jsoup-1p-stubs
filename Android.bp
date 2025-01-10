@@ -1,0 +1,5 @@
+java_library_static {
+    name: "jsoup_annotation_stubs",
+    srcs: ["src/**/*.java"],
+    visibility: ["//external/jsoup"],
+}
